@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Wazuh SOC homelab architecture: macOS and Windows agents send telemetry to Wazuh manager, indexer, and dashboard">
+<rect width="1000" height="420" rx="20" fill="#0c1625"/>
+<text x="48" y="56" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="bold" fill="#f4f7fb">Wazuh SOC Home Lab</text><text x="48" y="84" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#9fb1ca">Architecture overview  •  Illustrative diagram, not an original screenshot</text>
+<rect x="55" y="125" width="245" height="97" rx="12" fill="#19344a" stroke="#4ac0d6" stroke-width="2"/>
+<text x="177" y="165" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">macOS host</text><text x="177" y="192" font-family="Arial,Helvetica,sans-serif" font-size="16" text-anchor="middle" fill="#b5e4ed">Wazuh Agent 001</text>
+<rect x="55" y="251" width="245" height="97" rx="12" fill="#19344a" stroke="#4ac0d6" stroke-width="2"/>
+<text x="177" y="289" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">Windows ARM64</text><text x="177" y="319" font-family="Arial,Helvetica,sans-serif" font-size="16" text-anchor="middle" fill="#b5e4ed">Agent 002 + Defender</text>
+<rect x="420" y="155" width="252" height="164" rx="13" fill="#263453" stroke="#91a6ff" stroke-width="2"/>
+<text x="546" y="194" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">Ubuntu ARM64 VM</text>
+<text x="546" y="224" font-family="Arial,Helvetica,sans-serif" font-size="17" text-anchor="middle" fill="#ced7ff">Wazuh Manager</text>
+<text x="546" y="254" font-family="Arial,Helvetica,sans-serif" font-size="17" text-anchor="middle" fill="#ced7ff">Wazuh Indexer</text>
+<text x="546" y="284" font-family="Arial,Helvetica,sans-serif" font-size="17" text-anchor="middle" fill="#ced7ff">Wazuh Dashboard</text>
+<rect x="790" y="177" width="164" height="118" rx="13" fill="#163a35" stroke="#5de6a8" stroke-width="2"/>
+<text x="872" y="214" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">SOC analysis</text>
+<text x="872" y="243" font-family="Arial,Helvetica,sans-serif" font-size="15" text-anchor="middle" fill="#c3f1d6">Triage • FIM</text>
+<text x="872" y="269" font-family="Arial,Helvetica,sans-serif" font-size="15" text-anchor="middle" fill="#c3f1d6">Detection • Recovery</text>
+<path d="M300 174 H360 V219 H415" fill="none" stroke="#4ac0d6" stroke-width="3"/>
+<path d="M300 301 H360 V256 H415" fill="none" stroke="#4ac0d6" stroke-width="3"/>
+<path d="M408 213 l12 6 -12 6 M408 250 l12 6 -12 6" fill="none" stroke="#4ac0d6" stroke-width="3"/>
+<path d="M672 237 H784" fill="none" stroke="#5de6a8" stroke-width="3"/>
+<path d="M778 230 l12 7 -12 7" fill="none" stroke="#5de6a8" stroke-width="3"/>
+<text x="344" y="118" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c0cad8" text-anchor="middle">Agent telemetry</text>
+<text x="500" y="374" font-family="Arial,Helvetica,sans-serif" font-size="14" text-anchor="middle" fill="#8798ae">Controlled lab environment on Apple silicon with Parallels virtual machines</text>
+</svg>
